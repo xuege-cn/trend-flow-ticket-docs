@@ -79,6 +79,10 @@ export default defineConfig({
                 items: [
                     { text: "复盘总览", link: "/复盘/" },
                     {
+                        text: "连板二波战法·精选",
+                        link: "/复盘/连板二波战法·精选"
+                    },
+                    {
                         text: "文投控股逻辑证伪",
                         link: "/复盘/文投控股逻辑证伪"
                     }
@@ -287,6 +291,15 @@ export default defineConfig({
                 {
                     text: "复盘 · 总览",
                     items: [{ text: "总览", link: "/复盘/" }]
+                },
+                {
+                    text: "战法复盘",
+                    items: [
+                        {
+                            text: "连板二波战法·精选",
+                            link: "/复盘/连板二波战法·精选"
+                        }
+                    ]
                 },
                 {
                     text: "个股复盘",
