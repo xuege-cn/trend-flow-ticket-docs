@@ -79,6 +79,10 @@ export default defineConfig({
                 items: [
                     { text: "复盘总览", link: "/复盘/" },
                     {
+                        text: "盘后点将·2026-12-03",
+                        link: "/复盘/盘后点将·2026-12-03"
+                    },
+                    {
                         text: "连板二波战法·精选",
                         link: "/复盘/连板二波战法·精选"
                     },
@@ -307,6 +311,15 @@ export default defineConfig({
                 {
                     text: "复盘 · 总览",
                     items: [{ text: "总览", link: "/复盘/" }]
+                },
+                {
+                    text: "盘后点将",
+                    items: [
+                        {
+                            text: "盘后点将·2026-12-03",
+                            link: "/复盘/盘后点将·2026-12-03"
+                        }
+                    ]
                 },
                 {
                     text: "战法复盘",
