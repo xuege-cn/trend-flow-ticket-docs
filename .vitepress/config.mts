@@ -79,6 +79,10 @@ export default defineConfig({
                 items: [
                     { text: "复盘总览", link: "/复盘/" },
                     {
+                        text: "每日复盘·2026-12-07",
+                        link: "/复盘/每日复盘/2026-12-07"
+                    },
+                    {
                         text: "盘后点将·2026-12-03",
                         link: "/复盘/盘后点将·2026-12-03"
                     },
@@ -311,6 +315,15 @@ export default defineConfig({
                 {
                     text: "复盘 · 总览",
                     items: [{ text: "总览", link: "/复盘/" }]
+                },
+                {
+                    text: "每日复盘",
+                    items: [
+                        {
+                            text: "2026-12-07",
+                            link: "/复盘/每日复盘/2026-12-07"
+                        }
+                    ]
                 },
                 {
                     text: "盘后点将",
