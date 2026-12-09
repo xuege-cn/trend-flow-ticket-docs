@@ -71,6 +71,10 @@ export default defineConfig({
                     {
                         text: "连板周期频次",
                         link: "/研究报告/连板周期频次研究报告"
+                    },
+                    {
+                        text: "连板型主升常客名单",
+                        link: "/研究报告/连板型主升常客名单"
                     }
                 ]
             },
@@ -191,6 +195,10 @@ export default defineConfig({
                         {
                             text: "连板周期频次（龙洲式）",
                             link: "/研究报告/连板周期频次研究报告"
+                        },
+                        {
+                            text: "连板型主升常客名单",
+                            link: "/研究报告/连板型主升常客名单"
                         }
                     ]
                 }
