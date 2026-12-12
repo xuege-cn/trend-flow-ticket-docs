@@ -107,6 +107,10 @@ export default defineConfig({
                         link: "/复盘/盘后点将·2026-12-03"
                     },
                     {
+                        text: "脉冲循环操盘手册",
+                        link: "/复盘/脉冲循环操盘手册"
+                    },
+                    {
                         text: "连板二波战法·精选",
                         link: "/复盘/连板二波战法·精选"
                     },
@@ -377,6 +381,10 @@ export default defineConfig({
                 {
                     text: "战法复盘",
                     items: [
+                        {
+                            text: "脉冲循环操盘手册",
+                            link: "/复盘/脉冲循环操盘手册"
+                        },
                         {
                             text: "连板二波战法·精选",
                             link: "/复盘/连板二波战法·精选"
